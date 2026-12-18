@@ -25,13 +25,13 @@ To run this project locally, follow these steps:
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/amin-dmi/watch-store-app.git
+    git clone https://github.com/amin-dmi/watch_store.git
     ```
 
 2. Navigate to the project directory:
 
     ```bash
-    cd watch-store-app
+    cd watch_store
     ```
 
 3. Install dependencies:
